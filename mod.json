@@ -1,0 +1,34 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "thesillydoggo.audio-offset-fix",
+	"name": "Audio Offset Fix",
+	"version": "v1.0.0",
+	"developer": "TheSillyDoggo",
+	"description": "Fixes varied song timings caused by FMOD",
+	"settings": {
+        "enabled": {
+            "name": "Enabled",
+            "description": "Soft toggles the mod.",
+            "type": "bool",
+            "default": true
+        },
+        "only-on-start": {
+            "name": "Only on start",
+            "description": "Only offsets the music to the next cycle when it first starts, not when music time changes mid-attempt (due to mods / triggers).",
+            "type": "bool",
+            "default": true
+        },
+        "static-offset": {
+            "name": "Static Offset",
+            "description": "Instead of guessing (usually correctly) when the next cycle is and offsetting by only that amount of time, this forces a constant 12ms offset.",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
