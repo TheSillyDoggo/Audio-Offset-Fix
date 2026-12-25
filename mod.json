@@ -11,6 +11,9 @@
 	"version": "v1.0.0",
 	"developer": "TheSillyDoggo",
 	"description": "Fixes varied song timings caused by FMOD",
+    "links": {
+        "source": "https://github.com/TheSillyDoggo/Audio-Offset-Fix"
+    },
 	"settings": {
         "enabled": {
             "name": "Enabled",
